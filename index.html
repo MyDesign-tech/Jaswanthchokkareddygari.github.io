@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chokkareddygari Jaswanth | Portfolio</title>
+  <style>
+    body{font-family:Arial, sans-serif; max-width:980px; margin:40px auto; padding:0 16px; line-height:1.6;}
+    .top{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:flex-start;}
+    .card{border:1px solid #e7e7e7; border-radius:14px; padding:16px; margin:12px 0;}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:12px;}
+    a{color:#0b63ce; text-decoration:none;}
+    .btn{display:inline-block; padding:9px 12px; border:1px solid #ddd; border-radius:12px; margin-right:8px; margin-top:8px;}
+    .pill{display:inline-block; padding:6px 10px; border:1px solid #ddd; border-radius:999px; margin:6px 8px 0 0; font-size:13px;}
+    .muted{color:#666;}
+  </style>
+</head>
+<body>
+
+  <div class="top">
+    <div>
+      <h1>Chokkareddygari Jaswanth</h1>
+      <p class="muted">Full Stack Developer • Cloud/DevOps • GenAI</p>
+
+      <!-- Replace these 2 links -->
+      <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank">GitHub</a>
+      <a class="btn" href="YOUR-LINKEDIN-URL" target="_blank">LinkedIn</a>
+
+      <!-- Your email/phone from resume -->
+      <a class="btn" href="mailto:jashwanthchokkareddygari@gmail.com">Email</a>
+    </div>
+
+    <div class="card" style="min-width:280px;">
+      <b>Summary</b>
+      <p class="muted" style="margin-top:8px;">
+        Full Stack Developer with experience building cloud-native apps, microservices, CI/CD pipelines,
+        and GenAI-based automation/search solutions.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-top:0;">Skills</h2>
+    <div>
+      <span class="pill">Java / Spring Boot</span>
+      <span class="pill">Python (FastAPI/Django/Flask)</span>
+      <span class="pill">React / TypeScript</span>
+      <span class="pill">SQL (PostgreSQL/MySQL)</span>
+      <span class="pill">AWS (EC2/Lambda/S3/IAM)</span>
+      <span class="pill">CI/CD (Jenkins/GitHub Actions)</span>
+      <span class="pill">Docker / Kubernetes</span>
+      <span class="pill">LangChain / LlamaIndex</span>
+      <span class="pill">Semantic Search / RAG</span>
+    </div>
+  </div>
+
+  <h2>Projects</h2>
+  <p class="muted">Add your real repo links later. For now, keep placeholders.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Microservices + CI/CD Demo</h3>
+      <p class="muted">FastAPI/Django service + GitHub Actions pipeline.</p>
+      <!-- Replace with your repo link when you create it -->
+      <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>GenAI Document Processing</h3>
+      <p class="muted">Workflow demo: extraction + verification + compliance-style output.</p>
+      <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>Semantic Search (RAG)</h3>
+      <p class="muted">Embeddings + retrieval for documents / records.</p>
+      <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>React Dashboard</h3>
+      <p class="muted">KPI cards + charts + admin-style UI.</p>
+      <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank">View on GitHub</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-top:0;">Experience Snapshot</h2>
+    <ul>
+      <li>CI/CD pipelines with Jenkins + GitHub Actions and AWS deployments :contentReference[oaicite:3]{index=3}</li>
+      <li>Backend microservices using Python (FastAPI/Flask/Django) :contentReference[oaicite:4]{index=4}</li>
+      <li>GenAI automation + compliance workflows + semantic search :contentReference[oaicite:5]{index=5}</li>
+      <li>Frontend modernization AngularJS → React + Redux :contentReference[oaicite:6]{index=6}</li>
+      <li>Automated testing using PyTest/Unittest in pipelines :contentReference[oaicite:7]{index=7}</li>
+    </ul>
+  </div>
+
+  <p class="muted">© <span id="y"></span> Jaswanth</p>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
